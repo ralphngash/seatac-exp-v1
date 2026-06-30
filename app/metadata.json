@@ -1,0 +1,65 @@
+{
+    "/":  {
+              "title":  "Seatac Express | Transportation \u0026 Distribution Solutions",
+              "description":  "Seatac Express offers freight transportation, air/ocean recovery, LTL/FTL, cross docking, and warehousing in the Seattle-Tacoma area. 45+ years of reliable service.",
+              "openGraph":  {
+                                "images":  "https://www.seatacexpress.com/slide1.jpg"
+                            }
+          },
+    "/about":  {
+                   "title":  "About Us | Seatac Express",
+                   "description":  "Learn about Seatac Express — 45+ years serving the Seattle-Tacoma region with reliable freight transportation and distribution services.",
+                   "openGraph":  {
+                                     "images":  "https://www.seatacexpress.com/office2.jpg"
+                                 }
+               },
+    "/services":  {
+                      "title":  "Services | Seatac Express",
+                      "description":  "Air \u0026 ocean recovery, LTL/FTL, cross docking, same-day specials, dedicated hauls, oversize loads, and secure storage services.",
+                      "openGraph":  {
+                                        "images":  "https://www.seatacexpress.com/slide2.jpg"
+                                    }
+                  },
+    "/equipment":  {
+                       "title":  "Equipment | Seatac Express",
+                       "description":  "Our fleet includes straight trucks, 28\u0027 pups, 48\u0027 and 53\u0027 van trailers, curtain vans, and stepdeck trailers for all your freight needs.",
+                       "openGraph":  {
+                                         "images":  "https://www.seatacexpress.com/slide3.jpg"
+                                     }
+                   },
+    "/faq":  {
+                 "title":  "FAQ | Seatac Express",
+                 "description":  "Frequently asked questions about Seatac Express freight services, pickup schedules, service area, and more.",
+                 "openGraph":  {
+                                   "images":  "https://www.seatacexpress.com/slide4.jpg"
+                               }
+             },
+    "/careers":  {
+                     "title":  "Careers | Seatac Express",
+                     "description":  "Join the Seatac Express team. We\u0027re hiring CDL and non-CDL drivers. Equal opportunity employer, drug-free workplace.",
+                     "openGraph":  {
+                                       "images":  "https://www.seatacexpress.com/slide1.jpg"
+                                   }
+                 },
+    "/service-area":  {
+                          "title":  "Service Area | Seatac Express",
+                          "description":  "Seatac Express serves the extended Seattle-Tacoma region from the US/Canadian border to Olympia, WA.",
+                          "openGraph":  {
+                                            "images":  "https://www.seatacexpress.com/sa_map.jpg"
+                                        }
+                      },
+    "/quote":  {
+                   "title":  "Get a Quote | Seatac Express",
+                   "description":  "Request a freight rate quote from Seatac Express. Competitive rates for air/ocean, LTL/FTL, and dedicated hauls.",
+                   "openGraph":  {
+                                     "images":  "https://www.seatacexpress.com/slide4.jpg"
+                                 }
+               },
+    "/documents":  {
+                       "title":  "Documents | Seatac Express",
+                       "description":  "Download forms and documents for Seatac Express freight services.",
+                       "openGraph":  {
+                                         "images":  "https://www.seatacexpress.com/slide1.jpg"
+                                     }
+                   }
+}
